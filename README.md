@@ -2,6 +2,8 @@
 
 > Aplicación en Python para conservar un color y convertir el resto de la imagen a escala de grises. Funciona con fotografías, videos y cámara en tiempo real.
 
+Desarrollado por **Arturo Letona Porras**.
+
 ![Demostración del color selectivo](resaltando-un-color.gif)
 
 ## Características
@@ -42,8 +44,6 @@ En la aplicación, selecciona **Foto** para abrir una imagen o **Tiempo real** p
 
 La imagen se convierte del espacio de color BGR a HSV. El programa crea una máscara para el tono seleccionado, conserva esos píxeles en color y convierte los píxeles restantes a escala de grises. También aplica un filtro mediano y una operación morfológica para reducir ruido en la máscara.
 
-## Más información
+## Autor y contacto
 
-- [Artículo sobre el proyecto](https://omes-va.com/resaltando-color-de-un-fondo-en-grises/)
-- [Video del proyecto](https://youtu.be/AEsqJSTQJgk)
 - [Mi sitio web y contacto](https://arturoletonaporras.com/)
